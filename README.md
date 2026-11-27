@@ -492,3 +492,32 @@ Creemos que hemos trabajado de forma organizada y constante a lo largo de todas 
 
 
 
+
+## Documentación
+
+Todos los documentos del caso de estudio están en el repositorio, ordenados por práctica:
+
+**P1 · Investigación**
+- [UX_Research_Plan.pdf](P1/UX_Research_Plan.pdf) · El plan de investigación con usuarios.
+- [CompetitorAnalysis_EcoMarkets.pdf](P1/CompetitorAnalysis_EcoMarkets.pdf) · El análisis de la competencia, con otros mercados ecológicos.
+- [Persona_ Hazel.pdf](P1/Persona_%20Hazel.pdf) y [Persona_Jorge.pdf](P1/Persona_Jorge.pdf) · Las dos *personas*, los usuarios tipo del caso.
+- [Journy map_ Hazel.pdf](P1/Journy%20map_%20Hazel.pdf) y [Journy map_Jorge.pdf](P1/Journy%20map_Jorge.pdf) · El recorrido de cada una de ellas usando el servicio.
+- [Usability_Review_BioVeda.pdf](P1/Usability_Review_BioVeda.pdf) · La revisión de usabilidad de la web analizada (la plantilla vacía está en [Usability-review-template-2.pdf](P1/Usability-review-template-2.pdf)).
+
+**P2 · Ideación y diseño**
+- [Feedback-Capture-Grid.pdf](P2/Feedback-Capture-Grid.pdf) y [Empathy Customer Map.pdf](P2/Empathy%20Customer%20Map.pdf) · La recogida de ideas y el mapa de empatía.
+- [Scope Canvas.pdf](P2/Scope%20Canvas.pdf) · El alcance de la propuesta.
+- [task analysis - Hoja 1.pdf](P2/task%20analysis%20-%20Hoja%201.pdf) y [Users flows.pdf](P2/Users%20flows.pdf) · El análisis de tareas y los flujos de usuario.
+- [ORGANIZACIÓN LÓGICA DE NAVEGACIÓN.pdf](P2/ORGANIZACI%C3%93N%20L%C3%93GICA%20DE%20NAVEGACI%C3%93N.pdf) · El mapa del sitio y el etiquetado.
+- [Wireframe.pdf](P2/Wireframe.pdf), [Wireframe (1).pdf](P2/Wireframe%20%281%29.pdf) y [Wireframe (2).pdf](P2/Wireframe%20%282%29.pdf) · Los *wireframes*.
+- [bocetos-lofi.pdf](P2/bocetos-lofi.pdf) y [Bocetos figma.pdf](P2/Bocetos%20figma.pdf), [(1)](P2/Bocetos%20figma%20%281%29.pdf), [(2)](P2/Bocetos%20figma%20%282%29.pdf) · Los bocetos, primero a mano y después en Figma.
+
+**P3 · Prototipado**
+- [Moodboard.pdf](P3/Moodboard.pdf) · El *moodboard* con el estilo visual.
+- [Guidelines-1.pdf](P3/Guidelines-1.pdf) · La guía de estilo del diseño.
+
+**P4 · Evaluación**
+- [INFORME GRUPO B.pdf](P4/INFORME%20GRUPO%20B.pdf) · El informe de usabilidad que hicimos sobre el proyecto de otro grupo, *La Tertulia*, una app para un bar con eventos culturales. Describe la app, resume los resultados de las pruebas y propone mejoras.
+
+**Guiones de las prácticas**
+- [GuionesPracticas/](GuionesPracticas) · Los enunciados de las cinco prácticas y la asignación de grupos para el A/B testing.
